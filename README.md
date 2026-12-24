@@ -1,22 +1,31 @@
-![fengjinquarter · 长春冬夜，一列亮着灯的电车驶过雪地](winter.svg)
+![风景一刻 · fengjinquarter · 吉林大学软件工程](art/day.svg)
 
-### 你好，我是 fengjinquarter
+<!-- stats -->
+<sub>CHANGCHUN　 /　 UTC + 8　　 ✦　　 吉林大学 · 软件工程</sub>
+<!-- endstats -->
 
-在吉林大学读软件工程。喜欢把学习时卡住的地方，做成能动手试一试的小工具。
+<br>
 
-*Software engineering student at Jilin University. I build small tools for the things I’m learning.*
+### 一些作品　<sub><i>Selected work</i></sub>
 
----
+*01*　 **[mdnotes ↗](https://github.com/fengjinquarter/mdnotes)**　 ·　 <sub>Python</sub>
 
-#### 01　作品　·　Selected work
+平时用 Markdown 记笔记，也用 Python 写了一个轻量的笔记管理工具。  
+<sub><i>A small Python tool for keeping Markdown notes in order.</i></sub>
 
-[**mdnotes ↗**](https://github.com/fengjinquarter/mdnotes)　`Python`  
-轻量 Markdown 笔记管理工具。  
-*A lightweight way to manage Markdown notes.*
+*02*　 **Edge Lab**　 ·　 <sub>JavaScript　 /　 本地原型</sub>
 
-#### 02　正在探索　·　On my desk
+学触发器时，我有个疑问：输入已经变了，为什么输出还没变？  
+在这个小实验里，你可以先拨动 J 和 K，猜一猜 Q，再按下时钟。  
+<sub><i>Set the inputs, make a guess, then step through the clock edges.</i></sub>
 
-**一个时钟沿，究竟改变了什么？**  
-正在试做一个数字逻辑实验台。希望你能拨动输入，猜一次结果，再按下时钟验证。
+<details>
+<summary>试一拍　·　如果 Q = 1，拨到 JK = 01，在上升沿之前会发生什么？</summary>
 
-<sub>Changchun · 吉林大学　 /　 Winter 2026</sub>
+Q 仍然是 **1**。这个实验模拟理想的上升沿 JK 触发器。等到上升沿，01 才会让 Q 清零。
+
+</details>
+
+<!-- 以后在这里加入自己拍的照片与选好的诗句。 -->
+
+![再见 · See you around](art/bye.svg)
