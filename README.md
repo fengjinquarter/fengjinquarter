@@ -1,7 +1,7 @@
-![风景一刻 · fengjinquarter · 吉林大学软件工程](art/night.svg)
+![风景一刻 · fengjinquarter · 吉林大学软件工程](art/day.svg)
 
 <!-- stats -->
-<sub>长春　·　打个盹　　 /　　 mdnotes　 ☆ 0 stars　 ·　 0 forks</sub>
+<sub>长春　·　写代码　　 /　　 mdnotes　 ☆ 0 stars　 ·　 0 forks</sub>
 <!-- endstats -->
 
 <br>
